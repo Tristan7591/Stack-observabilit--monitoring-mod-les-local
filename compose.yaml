@@ -70,7 +70,7 @@ services:
   loki:
     <<: *defaults
     networks: [default, advisor-net]
-    image: grafana/loki:3.6.22@sha256:4cf4ceb20e88b0543c88b541a71797c22a46eade04dd588dcdebf9f2b9c36063
+    image: grafana/loki:3.7.11@sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e
     command: [-config.file=/etc/loki/local-config.yaml]
     volumes:
       - ./config/loki.yaml:/etc/loki/local-config.yaml:ro
